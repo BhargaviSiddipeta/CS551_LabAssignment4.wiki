@@ -49,3 +49,11 @@ Used Karma and Jasmine unit test cases to validate the following.
 ![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment4/blob/master/Documentation/8.PNG)
 
 ![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment4/blob/master/Documentation/9.PNG)
+
+## YSlow grading
+
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment4/blob/master/Documentation/10.PNG)
+
+## YSlow Statistics
+
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment4/blob/master/Documentation/11.PNG)
