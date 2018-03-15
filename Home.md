@@ -41,3 +41,11 @@ Used Karma and Jasmine unit test cases to validate the following.
     a)Mobile Number - Mobile number must contain exactly 10 digits and Zero must not be the first digit
     b)Email ID      - EmailID must contain "@" symbol
     c)Password      - Password must exceed 3 characters
+
+## code snippet
+
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment4/blob/master/Documentation/7.PNG)
+
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment4/blob/master/Documentation/8.PNG)
+
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment4/blob/master/Documentation/9.PNG)
