@@ -1,6 +1,6 @@
 Welcome to the CS551_LabAssignment4 wiki!
 
-This application is created using ionic framework which is a mashup of two applications, places api ang google map api.
+This application is created using ionic framework which is a mashup of two applications, google places api ang google map api.
 
 
 ## Sign up- sign in
